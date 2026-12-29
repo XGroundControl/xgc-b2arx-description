@@ -1,0 +1,31 @@
+B2 and ARX R5a Description
+
+The original XGC integration retains its Apache 2.0 notice in LICENSE.
+The complete terms are in LICENSES/Apache-2.0.txt.
+
+The B2 platform DAE meshes are from Unitree Robotics.
+https://github.com/unitreerobotics/unitree_ros/tree/aba18f45d1bc4398b9e78293c63f4e2e6c520b71/robots/b2_description
+See LICENSES/Unitree-ROS-BSD-3-Clause.txt.
+
+The arm meshes base_link.STL and link1.STL to link8.STL are from
+the ARX R5a model package. Their derived visual assets include the
+corresponding *_stl.dae files. See LICENSES/ARX-Model-BSD.txt.
+https://github.com/ARXroboticsX/ARX_Model/tree/a45e8dbb4b1844ae7aef62d16182e5f1724da6d3/R5/R5a
+
+The same nine arm meshes are distributed with a BSD 3-Clause license
+and an ARX attribution in the R5a description package.
+https://github.com/wee733/Isaac_Ros_CuMotion_ArxR5a/tree/3697451dd49e42df30055da43c959c2414c02053
+See LICENSES/ARX-description-BSD-3-Clause.txt and
+LICENSES/ARX-description-NOTICE.txt.
+
+Visual URDF files and any reduced meshes adapt these materials for ROS.
+MODEL_ASSET_NOTICE.md identifies the upstream models. Existing licenses
+and any earlier permissions remain in effect. No trademark rights are granted.
+
+Copyright 2026 XGC-Team contributors.
+Only the original XGC model contributions and documentation are licensed
+under CC BY-NC 4.0. See LICENSES/CC-BY-NC-4.0.txt.
+
+New XGC distribution scripts, workflows and the release inventory test
+are licensed under LicenseRef-XGC-NonCommercial-1.0.
+See LICENSES/LicenseRef-XGC-NonCommercial-1.0.txt.

@@ -1,0 +1,13 @@
+ARX R5a model package
+
+https://github.com/ARXroboticsX/ARX_Model/blob/a45e8dbb4b1844ae7aef62d16182e5f1724da6d3/R5/R5a/package.xml
+
+The package identifies its 3D models and declares the following license.
+
+<license>BSD</license>
+
+The model manifest does not specify a BSD variant. The corresponding
+robot description distribution includes a complete BSD 3-Clause notice
+and text in LICENSES/ARX-description-NOTICE.txt and
+LICENSES/ARX-description-BSD-3-Clause.txt. The R5 SDK license is preserved
+separately in LICENSES/ARX-R5-BSD-3-Clause.txt.
