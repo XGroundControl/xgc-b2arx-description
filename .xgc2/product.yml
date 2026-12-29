@@ -1,0 +1,47 @@
+apt:
+  depends:
+  - ros-noetic-urdf
+  distribution: focal
+  install:
+  - ros-noetic-xgc-b2arx-description
+  package_architectures:
+    ros-noetic-xgc-b2arx-description:
+    - amd64
+    - arm64
+  packages:
+  - ros-noetic-xgc-b2arx-description
+groups:
+- ros1
+- robot
+- description
+id: xgc-ros-noetic-b2arx-description
+kind: ros1-apt
+name: B2 and ARX R5a Description (Noetic)
+ownership:
+  paths:
+  - /opt/ros/noetic/share/b2arx_description
+release:
+  apt_versions:
+    focal: 0.1.0-4
+  ci_workflow: ci.yml
+  ref: noetic
+  repository: XGroundControl/xgc-b2arx-description
+  workflow: release.yml
+ros:
+  distro: noetic
+  packages:
+  - b2arx_description
+schema: xgc2.product.v1
+summary: B2 and ARX R5a visual description for ROS Noetic.
+usage:
+  install: 'sudo apt update
+
+    sudo apt install ros-noetic-xgc-b2arx-description
+
+    '
+  smoke_test: 'rospack find b2arx_description
+
+    test -f /opt/ros/noetic/share/b2arx_description/urdf/b2arx_visual.urdf
+
+    '
+version: 0.1.0-4

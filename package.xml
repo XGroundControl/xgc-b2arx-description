@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>b2arx_description</name>
+  <version>0.1.0</version>
+  <description>B2 and ARX R5a visual description for ROS Noetic.</description>
+
+  <maintainer email="apt@xgroundcontrol.com">XGroundControl Maintainers</maintainer>
+  <url type="repository">https://github.com/XGroundControl/xgc-b2arx-description</url>
+  <license>Apache-2.0</license>
+  <license>BSD</license>
+  <license>BSD-3-Clause</license>
+  <license>CC-BY-NC-4.0</license>
+  <license>LicenseRef-XGC-NonCommercial-1.0</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <exec_depend>urdf</exec_depend>
+
+  <test_depend>python3-nose</test_depend>
+
+  <export/>
+</package>
