@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>b2arx_description</name>
+  <version>0.1.0</version>
+  <description>B2 and ARX R5a visual description for ROS Jazzy.</description>
+
+  <maintainer email="apt@xgroundcontrol.com">XGroundControl Maintainers</maintainer>
+  <url type="repository">https://github.com/XGroundControl/xgc-b2arx-description</url>
+  <license>Apache-2.0</license>
+  <license>BSD</license>
+  <license>BSD-3-Clause</license>
+  <license>CC-BY-NC-4.0</license>
+  <license>LicenseRef-XGC-NonCommercial-1.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>urdf</exec_depend>
+
+  <test_depend>ament_cmake_pytest</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
